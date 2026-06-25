@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profil Saya</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:900px;
+    background:white;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 20px 40px rgba(0,0,0,0.25);
+}
+
+.header{
+    background:linear-gradient(135deg,#2563eb,#06b6d4);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+.profile-img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    border:5px solid white;
+    object-fit:cover;
+    margin-bottom:15px;
+}
+
+.header h1{
+    font-size:32px;
+    margin-bottom:8px;
+}
+
+.header p{
+    opacity:0.9;
+}
+
+.content{
+    padding:35px;
+}
+
+.section-title{
+    font-size:22px;
+    color:#1e293b;
+    margin-bottom:15px;
+    border-left:5px solid #2563eb;
+    padding-left:10px;
+}
+
+.about{
+    color:#555;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.info-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+    margin-bottom:30px;
+}
+
+.info-card{
+    background:#f8fafc;
+    padding:18px;
+    border-radius:15px;
+    border:1px solid #e2e8f0;
+}
+
+.info-card h4{
+    color:#2563eb;
+    margin-bottom:5px;
+}
+
+.social-media{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.social-media a{
+    text-decoration:none;
+    color:white;
+    padding:12px 20px;
+    border-radius:12px;
+    transition:0.3s;
+    font-weight:500;
+}
+
+.facebook{background:#1877F2;}
+.instagram{background:#E4405F;}
+.linkedin{background:#0A66C2;}
+.youtube{background:#FF0000;}
+.whatsapp{background:#25D366;}
+
+.social-media a:hover{
+    transform:translateY(-3px);
+}
+
+.footer{
+    text-align:center;
+    padding:20px;
+    background:#f1f5f9;
+    color:#64748b;
+}
+
+@media(max-width:768px){
+    .header h1{
+        font-size:26px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <img src="https://via.placeholder.com/150" alt="Foto Profil" class="profile-img">
+
+        <h1>HIRZAN SIDIK, S.Kom</h1>
+        <p>IT Support | Pengelola Data | Digital Transformation</p>
+    </div>
+
+    <div class="content">
+
+        <h2 class="section-title">Tentang Saya</h2>
+
+        <p class="about">
+            Halo, saya Hirzan Sidik. Saya memiliki minat dalam bidang teknologi informasi,
+            pengelolaan data, transformasi digital, pengembangan sistem informasi,
+            serta digitalisasi arsip dan administrasi. Saya senang mempelajari teknologi
+            baru untuk meningkatkan efektivitas dan efisiensi kerja.
+        </p>
+
+        <h2 class="section-title">Informasi Pribadi</h2>
+
+        <div class="info-grid">
+
+            <div class="info-card">
+                <h4>Nama Lengkap</h4>
+                <p>Hirzan Sidik, S.Kom</p>
+            </div>
+
+            <div class="info-card">
+                <h4>Pekerjaan</h4>
+                <p>IT Support & Administrasi</p>
+            </div>
+
+            <div class="info-card">
+                <h4>Email</h4>
+                <p>emailanda@gmail.com</p>
+            </div>
+
+            <div class="info-card">
+                <h4>Lokasi</h4>
+                <p>Jakarta, Indonesia</p>
+            </div>
+
+        </div>
+
+        <h2 class="section-title">Keahlian</h2>
+
+        <div class="info-grid">
+
+            <div class="info-card">
+                <h4>💻 Teknologi Informasi</h4>
+                <p>Web, Database, Networking</p>
+            </div>
+
+            <div class="info-card">
+                <h4>📊 Data Management</h4>
+                <p>Google Sheets, Excel, Dashboard</p>
+            </div>
+
+            <div class="info-card">
+                <h4>📁 Arsip Digital</h4>
+                <p>Digitalisasi dan Pengelolaan Dokumen</p>
+            </div>
+
+            <div class="info-card">
+                <h4>🚀 Inovasi</h4>
+                <p>Transformasi Digital dan Otomasi Kerja</p>
+            </div>
+
+        </div>
+
+        <h2 class="section-title">Media Sosial</h2>
+
+        <div class="social-media">
+            <a href="#" class="instagram">Instagram</a>
+            <a href="#" class="facebook">Facebook</a>
+            <a href="#" class="linkedin">LinkedIn</a>
+            <a href="#" class="youtube">YouTube</a>
+            <a href="#" class="whatsapp">WhatsApp</a>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        © 2026 | Profil Pribadi Hirzan Sidik
+    </div>
+
+</div>
+
+</body>
+</html>
